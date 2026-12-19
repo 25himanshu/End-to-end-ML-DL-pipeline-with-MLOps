@@ -14,3 +14,27 @@
 [2026-12-19 18:46:56,887: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<< 
 
 x========x]
+[2026-12-19 22:31:31,167: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-19 22:31:31,199: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-19 22:31:31,216: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-12-19 22:31:31,221: INFO: common: created directory at: artifacts]
+[2026-12-19 22:31:31,226: INFO: common: created directory at: artifacts/data_validation]
+[2026-12-19 23:22:58,347: INFO: main: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2026-12-19 23:22:58,352: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-19 23:22:58,354: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-19 23:22:58,357: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-12-19 23:22:58,359: INFO: common: created directory at: artifacts]
+[2026-12-19 23:22:58,361: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-12-19 23:22:58,362: INFO: data_ingestion: File already exists of size: ~ 25 KB]
+[2026-12-19 23:22:58,402: INFO: main: >>>>>> stage Data Ingestion stage completed <<<<<< 
+
+x========x]
+[2026-12-19 23:22:58,404: INFO: main: >>>>>> stage Data Validation stage started <<<<<<]
+[2026-12-19 23:22:58,409: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-19 23:22:58,428: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-19 23:22:58,438: INFO: common: yaml file: schema.yaml loaded successfully]
+[2026-12-19 23:22:58,449: INFO: common: created directory at: artifacts]
+[2026-12-19 23:22:58,452: INFO: common: created directory at: artifacts/data_validation]
+[2026-12-19 23:22:58,568: INFO: main: >>>>>> stage Data Validation stage completed <<<<<< 
+
+x========x]

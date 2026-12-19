@@ -1,5 +1,6 @@
 from mlProject import logger
 from mlProject.pipeline.step_01_data_ingestion import DataIngestionTrainingPipeline
+from mlProject.pipeline.step_02_data_validation import DataValidationTrainingPipeline
 
 
 
@@ -17,3 +18,19 @@ try:
 except Exception as e:
     logger.exception(e)
     raise e
+
+
+STAGE_NAME = "Data Validation stage"
+
+try:
+    logger.info(f">>>>>> stage {STAGE_NAME} started <<<<<<")
+
+    obj = DataValidationTrainingPipeline()
+    obj.main()
+
+    logger.info(f">>>>>> stage {STAGE_NAME} completed <<<<<< \n\nx========x")
+
+except Exception as e:
+    logger.exception(e)
+    raise e
+
